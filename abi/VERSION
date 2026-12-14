@@ -1,5 +1,5 @@
 # abi/VERSION
 # Vendored abi.h provenance. Update via: scripts/sync-abi.sh <commit>
-ENVOY_COMMIT=eb069979b61614a7b3a53b13778e78ba2a7965df
+ENVOY_COMMIT=a6ed77a5cddb73cda7d926ad9d90149ce4ae8967
 ENVOY_RELEASE=v1.38.0
-ABI_VERSION=v0.1.0
+ABI_VERSION=v0.2.0
